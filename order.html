@@ -1,0 +1,41 @@
+<html>
+<head>
+  <title>Reevs - Orders</title>
+  <link rel="stylesheet" href="index.css">
+  <script type="text/javascript" src="index.js"></script>
+</head>
+<body onload="loadOrder()">
+  <header>
+    <div>
+      <a href="#" class="logo">
+        <i><h2 class="logo-text"> 🍽️ Reevs 🥂</h2></i>
+      </a>
+    </div>
+    <div>
+      <ul>
+        <li><a href="index.html" class="header-elements">Home</a></li>
+        <li><a href="menu.html" class="header-elements">Menu</a></li>
+        <li><a href="order.html" class="header-elements">Orders</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <h2 style="text-align:center;">🍽️ Reevs - Orders</h2>
+  <div class="main">
+    <h3>Your Order</h3>
+    <div id="orderList"></div>
+    <div class="order summary">
+      <p class="orderp">Grand Total : <span id="op2">₹0</span></p>
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer links">
+      <a href="#">Rate Us</a><br>
+      <a href="#">Contact Us</a>
+    </div>
+    <p>Designed by Prasanna Seeram</p>
+  </footer>
+</body>
+</html>
